@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.13.0</title>
-      <pubDate>Thu, 26 Nov 2026 02:38:47 -0000</pubDate>
-      <sparkle:version>26</sparkle:version>
-      <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
+      <title>Version 0.14.0</title>
+      <pubDate>Thu, 03 Dec 2026 00:02:21 -0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Accounts map: drag a box to select and move many, align them, collapsible groups; every arrow reads A to B; email onto hosting picks Hosted on; lines join the nearest edge and avoid other modules; labels on top; simpler right-click menu; green ticks and red delete or cancel; new Guide page]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.13.0/Workbench.zip" sparkle:edSignature="SIrfd+KknhLzdpF3YP3cG3NfgkUeEMxhfjlDSDBSz5QWG/EtY71KiF6YO6Om1ap85R6w9ABq1vqnO59CpPRoBA==" length="8019563" type="application/octet-stream"/>
+      <description><![CDATA[Duplicate tabs; typing glitch fixes in Notes; pin and drag folders; the open note's folder stays expanded]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.14.0/Workbench.zip" sparkle:edSignature="lYflJWfjzcFMWLnFT0ER5VzUo8xAFUIzh3CU+u7belOOh4Cv0pXi8hs+CfR7nZQrT5wQtWDAi8e3BgPfF3gOBQ==" length="8041549" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
