@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.14.0</title>
-      <pubDate>Thu, 03 Dec 2026 00:02:21 -0000</pubDate>
-      <sparkle:version>27</sparkle:version>
-      <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+      <title>Version 0.15.0</title>
+      <pubDate>Sat, 05 Dec 2026 10:38:29 -0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.15.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Duplicate tabs; typing glitch fixes in Notes; pin and drag folders; the open note's folder stays expanded]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.14.0/Workbench.zip" sparkle:edSignature="lYflJWfjzcFMWLnFT0ER5VzUo8xAFUIzh3CU+u7belOOh4Cv0pXi8hs+CfR7nZQrT5wQtWDAi8e3BgPfF3gOBQ==" length="8041549" type="application/octet-stream"/>
+      <description><![CDATA[Weather and Docs tools; Mac-style Home widgets; Chrome tab features; Notes copy and paste, links, section tick box, locked note titles, Touch ID without keychain prompts]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.15.0/Workbench.zip" sparkle:edSignature="+T4/71ykx/jJd4DnaaC7cZQoFTKhYeY7k6T4XVh1gEC1Xjtc78vzDavT8eTgD2mbepFj36Gm2SpUm4K1e0rSDQ==" length="8442321" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
