@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.15.0</title>
-      <pubDate>Sat, 05 Dec 2026 10:38:29 -0000</pubDate>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>0.15.0</sparkle:shortVersionString>
+      <title>Version 0.16.0</title>
+      <pubDate>Sat, 05 Dec 2026 11:25:25 -0000</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>0.16.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Weather and Docs tools; Mac-style Home widgets; Chrome tab features; Notes copy and paste, links, section tick box, locked note titles, Touch ID without keychain prompts]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.15.0/Workbench.zip" sparkle:edSignature="+T4/71ykx/jJd4DnaaC7cZQoFTKhYeY7k6T4XVh1gEC1Xjtc78vzDavT8eTgD2mbepFj36Gm2SpUm4K1e0rSDQ==" length="8442321" type="application/octet-stream"/>
+      <description><![CDATA[Exact tab duplicate and move to window; widgets in three Mac sizes with drag; Weather day details and even modules; Paste and Match Style; floating Copy button; restore prompt asked once]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.16.0/Workbench.zip" sparkle:edSignature="kKNaay7EWnAJmaZRJ+1SJx8BCkCUsWwtO6q/UZM9BrwFM69CX6u9r3xdtR24FW068tiHsgy3sbwmy26hGLRbAg==" length="8513743" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
