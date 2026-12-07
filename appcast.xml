@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.17.1</title>
-      <pubDate>Mon, 07 Dec 2026 06:57:58 -0000</pubDate>
-      <sparkle:version>31</sparkle:version>
-      <sparkle:shortVersionString>0.17.1</sparkle:shortVersionString>
+      <title>Version 0.17.2</title>
+      <pubDate>Mon, 07 Dec 2026 07:18:55 -0000</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.17.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Behind the scenes: tabs now open apps through an app registry. Your saved tabs keep working.]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.17.1/Workbench.zip" sparkle:edSignature="IENWDxZorJsX1BA6d/xVuqItDokuTe4+i+nh3sXEr4PQymQ1anv4ojJofyHegYQsWkE9yqnCYWSEuo/EYE20DA==" length="8611948" type="application/octet-stream"/>
+      <description><![CDATA[Notes tabs reopen the note they had open when Workbench restarts.]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.17.2/Workbench.zip" sparkle:edSignature="yh0EfSKqKXU2hIF3UgvePooEoRV4B5GGPN8AFo6k6cwYiMc5iwIC1brPUztmButnujlfnDwJoBuG7K9Dadj8CA==" length="8615318" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
