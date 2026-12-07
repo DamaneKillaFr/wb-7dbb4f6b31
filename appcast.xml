@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.24.0</title>
-      <pubDate>Mon, 07 Dec 2026 12:06:30 -0000</pubDate>
-      <sparkle:version>39</sparkle:version>
-      <sparkle:shortVersionString>0.24.0</sparkle:shortVersionString>
+      <title>Version 0.25.0</title>
+      <pubDate>Mon, 07 Dec 2026 22:55:26 -0000</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>0.25.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Notes comes from its own app repository (1.4.0); warning when a notes folder is open in My Notes too]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.24.0/Workbench.zip" sparkle:edSignature="fkGEsP4f6QG84yZf/eD/1FpBL7p9bT/ANFIN1mG2Xc8Zyla2E1waey/fUdCo2/W9ht17n6MaCb8ug2zf80CoCQ==" length="8686735" type="application/octet-stream"/>
+      <description><![CDATA[Sona comes from its own app repository (1.6.0); the tab says Sona; only one copy of Sona holds the key]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.25.0/Workbench.zip" sparkle:edSignature="Kzs7Y6PPJRIfwZ8Ln8VCEThCxTZhBeohDSo9aNCg60b6sSIylGtgCxvSeJuet3Clwwt9WRMiB4UT8zaBSJNTAQ==" length="9977023" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
