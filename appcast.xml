@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.19.0</title>
-      <pubDate>Mon, 07 Dec 2026 08:55:45 -0000</pubDate>
-      <sparkle:version>34</sparkle:version>
-      <sparkle:shortVersionString>0.19.0</sparkle:shortVersionString>
+      <title>Version 0.20.0</title>
+      <pubDate>Mon, 07 Dec 2026 09:45:32 -0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.20.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Convert and Speed test come from their own app repository (1.0.0).]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.19.0/Workbench.zip" sparkle:edSignature="Kpy8J4xxLV2Rcfc6zQ7NuacILjfGxipiI4v1LDLtEx28t7LyIZsr7TRdLd2+SZkEDxG9a3GNUxZVucIJr910BA==" length="8632322" type="application/octet-stream"/>
+      <description><![CDATA[Calendar and Reminders come from their own app repositories (1.0.0). Weather and Convert 1.0.1.]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.20.0/Workbench.zip" sparkle:edSignature="XYyWzG+65pyN0bmyXYkJfaOyr4XAuZJm3MmHd+aNbum9rzgQlsYA1s4ZB9voBN9XCQxpwcrIsb/2Sf03Vt3YAQ==" length="8624745" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
