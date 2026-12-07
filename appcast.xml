@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.21.0</title>
-      <pubDate>Mon, 07 Dec 2026 10:04:03 -0000</pubDate>
-      <sparkle:version>36</sparkle:version>
-      <sparkle:shortVersionString>0.21.0</sparkle:shortVersionString>
+      <title>Version 0.22.0</title>
+      <pubDate>Mon, 07 Dec 2026 10:17:45 -0000</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.22.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Freight and Print come from their own app repository (1.0.0).]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.21.0/Workbench.zip" sparkle:edSignature="4pyZlmycozsOmOpQKDNaFfqem2dxC50bKIJxHBdRBE15rBCAaXLA0XQLIpQzIw6M2Jl+saqxEF+U42Z9GTWkCQ==" length="8630252" type="application/octet-stream"/>
+      <description><![CDATA[Downloader comes from its own app repository (1.0.0).]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.22.0/Workbench.zip" sparkle:edSignature="m0iJb6mzYDi5etJ5EGReb+zcfT/iEYrPKlogcfgnRZQhJCpG7LcJI4k2IFMCBOKas4DfiGdICycFzgXUhv0sAA==" length="8633130" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
