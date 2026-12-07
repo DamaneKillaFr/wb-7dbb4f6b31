@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.17.2</title>
-      <pubDate>Mon, 07 Dec 2026 07:18:55 -0000</pubDate>
-      <sparkle:version>32</sparkle:version>
-      <sparkle:shortVersionString>0.17.2</sparkle:shortVersionString>
+      <title>Version 0.18.0</title>
+      <pubDate>Mon, 07 Dec 2026 07:41:30 -0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.18.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Notes tabs reopen the note they had open when Workbench restarts.]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.17.2/Workbench.zip" sparkle:edSignature="yh0EfSKqKXU2hIF3UgvePooEoRV4B5GGPN8AFo6k6cwYiMc5iwIC1brPUztmButnujlfnDwJoBuG7K9Dadj8CA==" length="8615318" type="application/octet-stream"/>
+      <description><![CDATA[Weather comes from its own app repository (Weather 1.0.0).]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.18.0/Workbench.zip" sparkle:edSignature="i3+AjGCt5zVYpUMM+qQGNSERdVgYYZc+skAGM9htCO6M7n2HU5JpCEMAVmQa21Q3XFRmf+oZYVux330rOl9LAg==" length="8620353" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
