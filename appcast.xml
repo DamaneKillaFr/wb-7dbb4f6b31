@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.27.3</title>
-      <pubDate>Tue, 08 Dec 2026 03:33:20 -0000</pubDate>
-      <sparkle:version>45</sparkle:version>
-      <sparkle:shortVersionString>0.27.3</sparkle:shortVersionString>
+      <title>Version 0.27.4</title>
+      <pubDate>Tue, 08 Dec 2026 06:14:41 -0000</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>0.27.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Each app keeps only its own data: Sona no longer copies words from a separate Sona app.]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.27.3/Workbench.zip" sparkle:edSignature="T5H3a4c2RLzLhZBqi2zfo9FGi4mENM1wN4WbPlzx6VeETfWZGz7Bu7k4Me1lnGtDbn8ExIcd3K9v3NbuxB6WBA==" length="9934401" type="application/octet-stream"/>
+      <description><![CDATA[Privacy: nothing personal inside the app (no preset words or places; generic examples)]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.27.4/Workbench.zip" sparkle:edSignature="zdvc/cP2+3D1qzFZp9DpB9i5UradYPo6NBwidS7mt+uccUZwDzeyKYzhJrwp6ebf14j9WUS2TLvlMMMmnVS/DQ==" length="9943912" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
