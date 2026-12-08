@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.26.0</title>
-      <pubDate>Tue, 08 Dec 2026 00:12:30 -0000</pubDate>
-      <sparkle:version>41</sparkle:version>
-      <sparkle:shortVersionString>0.26.0</sparkle:shortVersionString>
+      <title>Version 0.27.0</title>
+      <pubDate>Tue, 08 Dec 2026 02:28:05 -0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.27.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Notes Settings in the menu bar (Notes 1.4.1)]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.26.0/Workbench.zip" sparkle:edSignature="Y0kWOqN/zZ0Q9lP3k5l0RDy2lannszPx3IgcYUsPRA/XD7ykUXyWTRfZd4lenaD/M7xIemR+U79atJjHqeiwAg==" length="9988132" type="application/octet-stream"/>
+      <description><![CDATA[New Back button to New tab. Simpler help pages. Accounts is only shown if you have already saved accounts.]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.27.0/Workbench.zip" sparkle:edSignature="WjZQWk+ulfB404bKe3mIFuIRm1S8Td+8Y8LZMrJK18hAVIgCtQhzdO4/g8XuAcYlftYe6kNmucMgKzlHS2TZBg==" length="9949443" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
