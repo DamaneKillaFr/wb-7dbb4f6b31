@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.27.4</title>
-      <pubDate>Tue, 08 Dec 2026 06:14:41 -0000</pubDate>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>0.27.4</sparkle:shortVersionString>
+      <title>Version 0.28.0</title>
+      <pubDate>Tue, 08 Dec 2026 06:55:29 -0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>0.28.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Privacy: nothing personal inside the app (no preset words or places; generic examples)]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.27.4/Workbench.zip" sparkle:edSignature="zdvc/cP2+3D1qzFZp9DpB9i5UradYPo6NBwidS7mt+uccUZwDzeyKYzhJrwp6ebf14j9WUS2TLvlMMMmnVS/DQ==" length="9943912" type="application/octet-stream"/>
+      <description><![CDATA[Backup of your notes and data before a new version first opens; updates are now required]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.28.0/Workbench.zip" sparkle:edSignature="nDOcgn+7empuDvpkot/+1Ju1yAKAGCEFsl2BCA03Sc3PQP9yodXOIvTDlmjmUX4XTI9Gtx6S7OzTLU6Hu+nXDg==" length="9975942" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
