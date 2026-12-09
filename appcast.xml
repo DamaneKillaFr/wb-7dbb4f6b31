@@ -3,13 +3,13 @@
   <channel>
     <title>Workbench</title>
     <item>
-      <title>Version 0.28.6</title>
-      <pubDate>Wed, 09 Dec 2026 04:04:36 -0000</pubDate>
-      <sparkle:version>53</sparkle:version>
-      <sparkle:shortVersionString>0.28.6</sparkle:shortVersionString>
+      <title>Version 0.35.0</title>
+      <pubDate>Wed, 09 Dec 2026 10:15:37 -0000</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>0.35.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Small fixes to app names and permission messages. Each app keeps its own data.]]></description>
-      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.28.6/Workbench.zip" sparkle:edSignature="j7StjU0nqgY5r4Vyxmpd39OfSyKUK1AJknycVoy3a1BPdyzrzWr/KQY6kDRzClZVE/ksVUMQWJq+kSjWG4WhCw==" length="10272072" type="application/octet-stream"/>
+      <description><![CDATA[Tabs like Chrome: pin, groups, Open in New Tab, hover cards, group delete keeps tabs, edge setting]]></description>
+      <enclosure url="https://github.com/DamaneKillaFr/wb-7dbb4f6b31/releases/download/v0.35.0/Workbench.zip" sparkle:edSignature="1LoUHaICi/JI5jzaSS/xhcfIW6SadhxPr02rrxz5YxJCThnJMzbOQqladohcNM82goqhDgNr+7qXDVnYPF+PBA==" length="10400906" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
